@@ -5,6 +5,7 @@ import unittest
 
 DATA = json.loads((Path(__file__).resolve().parents[1] / 'data/ee.json').read_text(encoding='utf-8'))
 DAYS = DATA['referendums']
+RESTORATION = DAYS['ee:referendum:1991-03-03']
 CONSTITUTION = DAYS['ee:referendum:1992-06-28']
 ACCESSION = DAYS['ee:referendum:2003-09-14']
 COUNTS = ('turnout_denominator', 'yes_votes', 'no_votes', 'invalid_ballots')
@@ -13,6 +14,7 @@ COUNTS = ('turnout_denominator', 'yes_votes', 'no_votes', 'invalid_ballots')
 class ReferendumTest(unittest.TestCase):
     def test_decisions(self):
         cases = [
+            (RESTORATION, 'main', 1144309, 948130, 737964, 203199, 6967, 'approved'),
             (CONSTITUTION, 'main', 669080, 446708, 407867, 36147, 2694, 'approved'),
             (CONSTITUTION, 'additional', 669080, 446478, 205980, 236819, 3679, 'rejected'),
             (ACCESSION, 'main', 867714, 555835, 369657, 183454, 2724, 'approved'),
@@ -34,6 +36,15 @@ class ReferendumTest(unittest.TestCase):
                 self.assertEqual(q['yes_votes'] + q['no_votes'], q['valid_ballots'])
                 self.assertEqual(q['valid_ballots'] + q['invalid_ballots'], q['voters'])
                 self.assertLessEqual(q['voters'], q['turnout_denominator'])
+
+    def test_1991_protocol(self):
+        q = RESTORATION['questions']['main']
+        self.assertEqual(q['ballot_recipients'], 949354)
+        self.assertLessEqual(q['voters'], q['ballot_recipients'])
+        self.assertLessEqual(q['ballot_recipients'], q['turnout_denominator'])
+        self.assertNotIn('turnout_percent', q)
+        self.assertEqual((RESTORATION['reporting_voting_districts'], RESTORATION['voting_districts']), (1001, 1008))
+        self.assertTrue(any(f.get('field') == 'reporting_voting_districts' for f in RESTORATION['flags']))
 
     def test_published_turnout(self):
         for day, key, published, calculated in [(CONSTITUTION, 'main', 66.8, 66.8),

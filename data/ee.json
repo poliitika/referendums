@@ -2,6 +2,9 @@
   "country_code": "ee",
   "sources": [
     "https://www.valimised.ee/en/previous-elections",
+    "https://www.riigiteataja.ee/akt/30348",
+    "https://www.riigiteataja.ee/akt/13069820",
+    "https://www.riigiteataja.ee/akt/623093",
     "https://www.valimised.ee/et/valimiste-arhiiv/rahvahaaletused/rahvahaaletus-eesti-vabariigi-pohiseaduse-eelnou-pohiseaduse",
     "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=20",
     "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=22",
@@ -14,6 +17,36 @@
   ],
   "retrieved_on": "2026-12-21",
   "referendums": {
+    "ee:referendum:1991-03-03": {
+      "referendum_date": "1991-03-03",
+      "sources": [
+        "https://www.riigiteataja.ee/akt/30348",
+        "https://www.riigiteataja.ee/akt/13069820"
+      ],
+      "voting_districts": 1008,
+      "reporting_voting_districts": 1001,
+      "questions": {
+        "main": {
+          "text": "Kas Teie tahate Eesti Vabariigi riikliku iseseisvuse ja sõltumatuse taastamist?",
+          "turnout_denominator": 1144309,
+          "ballot_recipients": 949354,
+          "voters": 948130,
+          "valid_ballots": 941163,
+          "invalid_ballots": 6967,
+          "yes_votes": 737964,
+          "no_votes": 203199,
+          "outcome": "approved"
+        }
+      },
+      "flags": [
+        {
+          "field": "reporting_voting_districts",
+          "checked_on": "2026-12-21",
+          "source": "https://www.riigiteataja.ee/akt/13069820",
+          "comment": "The confirmed protocol records reports from 1001 of 1008 voting districts. It does not explain the gap. National counts are reproduced without adjustment."
+        }
+      ]
+    },
     "ee:referendum:1992-06-28": {
       "referendum_date": "1992-06-28",
       "sources": [
@@ -365,6 +398,7 @@
     "ee:referendum:2003-09-14": {
       "referendum_date": "2003-09-14",
       "sources": [
+        "https://www.riigiteataja.ee/akt/623093",
         "https://www.valimised.ee/et/valimiste-arhiiv/rahvahaaletused/rahvahaaletus-euroopa-liiduga-uhinemise-ning-eesti-vabariigi",
         "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=21",
         "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=22",

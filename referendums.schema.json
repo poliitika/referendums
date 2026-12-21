@@ -16,8 +16,11 @@
         "type": "object",
         "additionalProperties": false,
         "required": ["referendum_date", "sources", "questions"],
+        "dependentRequired": {"reporting_voting_districts": ["voting_districts"]},
         "properties": {
           "referendum_date": {"type": "string", "format": "date"},
+          "voting_districts": {"type": "integer", "minimum": 1},
+          "reporting_voting_districts": {"$ref": "#/$defs/count"},
           "sources": {"$ref": "#/$defs/sources"},
           "questions": {
             "type": "object",
@@ -32,7 +35,7 @@
               "additionalProperties": false,
               "required": ["checked_on", "comment", "source"],
               "properties": {
-                "field": {"enum": ["referendum_date", "sources", "questions"]},
+                "field": {"enum": ["referendum_date", "sources", "questions", "voting_districts", "reporting_voting_districts"]},
                 "checked_on": {"type": "string", "format": "date"},
                 "comment": {"type": "string", "pattern": "\\S"},
                 "source": {"$ref": "#/$defs/source"}
@@ -60,10 +63,11 @@
     "question": {
       "$ref": "#/$defs/counts",
       "unevaluatedProperties": false,
-      "required": ["text", "voters", "turnout_percent", "valid_ballots", "outcome"],
+      "required": ["text", "voters", "valid_ballots", "outcome"],
       "properties": {
         "text": {"type": "string", "pattern": "\\S"},
         "turnout_denominator": {"minimum": 1},
+        "ballot_recipients": {"$ref": "#/$defs/count"},
         "voters": {"$ref": "#/$defs/count"},
         "turnout_percent": {"type": "number", "minimum": 0, "maximum": 100},
         "valid_ballots": {"$ref": "#/$defs/count"},
