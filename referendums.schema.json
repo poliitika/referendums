@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "National referendums with yes/no questions",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["country_code", "sources", "retrieved_on", "referendums"],
+  "properties": {
+    "country_code": {"type": "string", "pattern": "^[a-z]{2}$"},
+    "sources": {"$ref": "#/$defs/sources"},
+    "retrieved_on": {"type": "string", "format": "date"},
+    "referendums": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {"pattern": "^[a-z]{2}:referendum:[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["referendum_date", "sources", "questions"],
+        "properties": {
+          "referendum_date": {"type": "string", "format": "date"},
+          "sources": {"$ref": "#/$defs/sources"},
+          "questions": {
+            "type": "object",
+            "minProperties": 1,
+            "propertyNames": {"pattern": "^[a-z0-9][a-z0-9_-]*$"},
+            "additionalProperties": {"$ref": "#/$defs/question"}
+          },
+          "flags": {
+            "type": "array", "minItems": 1, "uniqueItems": true,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["checked_on", "comment", "source"],
+              "properties": {
+                "field": {"enum": ["referendum_date", "sources", "questions"]},
+                "checked_on": {"type": "string", "format": "date"},
+                "comment": {"type": "string", "pattern": "\\S"},
+                "source": {"$ref": "#/$defs/source"}
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "source": {"type": "string", "format": "uri", "pattern": "^https://[^/\\s]+"},
+    "sources": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/source"}},
+    "count": {"type": "integer", "minimum": 0},
+    "counts": {
+      "type": "object",
+      "required": ["turnout_denominator", "yes_votes", "no_votes", "invalid_ballots"],
+      "properties": {
+        "turnout_denominator": {"$ref": "#/$defs/count"},
+        "yes_votes": {"$ref": "#/$defs/count"},
+        "no_votes": {"$ref": "#/$defs/count"},
+        "invalid_ballots": {"$ref": "#/$defs/count"}
+      }
+    },
+    "question": {
+      "$ref": "#/$defs/counts",
+      "unevaluatedProperties": false,
+      "required": ["text", "voters", "turnout_percent", "valid_ballots", "outcome"],
+      "properties": {
+        "text": {"type": "string", "pattern": "\\S"},
+        "turnout_denominator": {"minimum": 1},
+        "voters": {"$ref": "#/$defs/count"},
+        "turnout_percent": {"type": "number", "minimum": 0, "maximum": 100},
+        "valid_ballots": {"$ref": "#/$defs/count"},
+        "outcome": {"enum": ["approved", "rejected"]},
+        "reporting_units": {
+          "type": "object", "minProperties": 1,
+          "propertyNames": {"pattern": "\\S"},
+          "additionalProperties": {"$ref": "#/$defs/counts", "unevaluatedProperties": false}
+        },
+        "overseas_unit": {"type": "string", "pattern": "\\S"},
+        "overseas_subset": {
+          "$ref": "#/$defs/counts",
+          "unevaluatedProperties": false,
+          "required": ["included_in"],
+          "properties": {"included_in": {"type": "string", "pattern": "\\S"}}
+        }
+      },
+      "dependentRequired": {"overseas_unit": ["reporting_units"], "overseas_subset": ["reporting_units"]},
+      "not": {"required": ["overseas_unit", "overseas_subset"]}
+    }
+  }
+}

@@ -1,0 +1,500 @@
+{
+  "country_code": "ee",
+  "sources": [
+    "https://www.valimised.ee/en/previous-elections",
+    "https://www.valimised.ee/et/valimiste-arhiiv/rahvahaaletused/rahvahaaletus-eesti-vabariigi-pohiseaduse-eelnou-pohiseaduse",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=20",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=22",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=23",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=24",
+    "https://www.valimised.ee/et/valimiste-arhiiv/rahvahaaletused/rahvahaaletus-euroopa-liiduga-uhinemise-ning-eesti-vabariigi",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=21",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=25",
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=26"
+  ],
+  "retrieved_on": "2026-12-21",
+  "referendums": {
+    "ee:referendum:1992-06-28": {
+      "referendum_date": "1992-06-28",
+      "sources": [
+        "https://www.valimised.ee/et/valimiste-arhiiv/rahvahaaletused/rahvahaaletus-eesti-vabariigi-pohiseaduse-eelnou-pohiseaduse",
+        "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=20",
+        "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=22",
+        "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=23",
+        "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=24"
+      ],
+      "questions": {
+        "main": {
+          "text": "Kas Teie olete rahvahääletusele esitatud Eesti Vabariigi põhiseaduse eelnõu ja põhiseaduse rakendamise seaduse eelnõu poolt?",
+          "turnout_denominator": 669080,
+          "voters": 446708,
+          "turnout_percent": 66.8,
+          "valid_ballots": 444014,
+          "invalid_ballots": 2694,
+          "yes_votes": 407867,
+          "no_votes": 36147,
+          "outcome": "approved",
+          "reporting_units": {
+            "Tallinn: Lõuna-Tallinn (sh Saue)": {
+              "turnout_denominator": 41147,
+              "yes_votes": 26568,
+              "no_votes": 2205,
+              "invalid_ballots": 128
+            },
+            "Tallinn: Põhja-Tallinn": {
+              "turnout_denominator": 29959,
+              "yes_votes": 19009,
+              "no_votes": 1268,
+              "invalid_ballots": 116
+            },
+            "Tallinn: Lääne-Tallinn": {
+              "turnout_denominator": 46410,
+              "yes_votes": 30090,
+              "no_votes": 2009,
+              "invalid_ballots": 109
+            },
+            "Tallinn: Ida-Tallinn (sh Maardu)": {
+              "turnout_denominator": 42242,
+              "yes_votes": 25659,
+              "no_votes": 1653,
+              "invalid_ballots": 112
+            },
+            "Harjumaa": {
+              "turnout_denominator": 45502,
+              "yes_votes": 29957,
+              "no_votes": 2357,
+              "invalid_ballots": 188
+            },
+            "Raplamaa": {
+              "turnout_denominator": 22768,
+              "yes_votes": 13857,
+              "no_votes": 1900,
+              "invalid_ballots": 81
+            },
+            "Hiiumaa": {
+              "turnout_denominator": 7668,
+              "yes_votes": 5088,
+              "no_votes": 385,
+              "invalid_ballots": 38
+            },
+            "Läänemaa": {
+              "turnout_denominator": 17259,
+              "yes_votes": 10753,
+              "no_votes": 803,
+              "invalid_ballots": 106
+            },
+            "Saaremaa": {
+              "turnout_denominator": 25334,
+              "yes_votes": 15668,
+              "no_votes": 1240,
+              "invalid_ballots": 153
+            },
+            "Kohtla-Järve linn": {
+              "turnout_denominator": 13800,
+              "yes_votes": 7657,
+              "no_votes": 433,
+              "invalid_ballots": 50
+            },
+            "Narva linn": {
+              "turnout_denominator": 6096,
+              "yes_votes": 3604,
+              "no_votes": 457,
+              "invalid_ballots": 85
+            },
+            "Sillamäe linn": {
+              "turnout_denominator": 446,
+              "yes_votes": 352,
+              "no_votes": 29,
+              "invalid_ballots": 0
+            },
+            "Ida-Virumaa": {
+              "turnout_denominator": 15562,
+              "yes_votes": 10835,
+              "no_votes": 796,
+              "invalid_ballots": 68
+            },
+            "Järvamaa": {
+              "turnout_denominator": 27374,
+              "yes_votes": 17069,
+              "no_votes": 1966,
+              "invalid_ballots": 104
+            },
+            "Lääne-Virumaa": {
+              "turnout_denominator": 40978,
+              "yes_votes": 24743,
+              "no_votes": 1568,
+              "invalid_ballots": 186
+            },
+            "Jõgevamaa": {
+              "turnout_denominator": 25945,
+              "yes_votes": 14015,
+              "no_votes": 1395,
+              "invalid_ballots": 81
+            },
+            "Viljandimaa": {
+              "turnout_denominator": 42892,
+              "yes_votes": 27830,
+              "no_votes": 2125,
+              "invalid_ballots": 149
+            },
+            "Tartu linn": {
+              "turnout_denominator": 54259,
+              "yes_votes": 28655,
+              "no_votes": 2444,
+              "invalid_ballots": 285
+            },
+            "Tartumaa": {
+              "turnout_denominator": 27616,
+              "yes_votes": 16161,
+              "no_votes": 1711,
+              "invalid_ballots": 92
+            },
+            "Põlvamaa": {
+              "turnout_denominator": 21218,
+              "yes_votes": 10779,
+              "no_votes": 1192,
+              "invalid_ballots": 57
+            },
+            "Valgamaa": {
+              "turnout_denominator": 22705,
+              "yes_votes": 14129,
+              "no_votes": 1110,
+              "invalid_ballots": 74
+            },
+            "Võrumaa": {
+              "turnout_denominator": 26295,
+              "yes_votes": 15649,
+              "no_votes": 1102,
+              "invalid_ballots": 124
+            },
+            "Pärnu linn": {
+              "turnout_denominator": 29678,
+              "yes_votes": 17528,
+              "no_votes": 2060,
+              "invalid_ballots": 187
+            },
+            "Pärnumaa": {
+              "turnout_denominator": 27613,
+              "yes_votes": 14202,
+              "no_votes": 3733,
+              "invalid_ballots": 95
+            },
+            "Lisajaoskonnad": {
+              "turnout_denominator": 8314,
+              "yes_votes": 8010,
+              "no_votes": 206,
+              "invalid_ballots": 26
+            }
+          },
+          "overseas_unit": "Lisajaoskonnad"
+        },
+        "additional": {
+          "text": "Kas Teie olete selle poolt, et põhiseaduse rakendamise seadusse lisatakse säte: „Lubada pärast põhiseaduse jõustumist toimuval esimesel Riigikogu ja Vabariigi Presidendi valimisel osaleda ka Eesti kodakondsuse taotlejatel, kes on taotluse esitanud 1992. aasta 5. juuniks“?",
+          "turnout_denominator": 669080,
+          "voters": 446478,
+          "turnout_percent": 66.8,
+          "valid_ballots": 442799,
+          "invalid_ballots": 3679,
+          "yes_votes": 205980,
+          "no_votes": 236819,
+          "outcome": "rejected",
+          "reporting_units": {
+            "Tallinn: Lõuna-Tallinn (sh Saue)": {
+              "turnout_denominator": 41147,
+              "yes_votes": 11816,
+              "no_votes": 16881,
+              "invalid_ballots": 230
+            },
+            "Tallinn: Põhja-Tallinn": {
+              "turnout_denominator": 29959,
+              "yes_votes": 8028,
+              "no_votes": 12180,
+              "invalid_ballots": 178
+            },
+            "Tallinn: Lääne-Tallinn": {
+              "turnout_denominator": 46410,
+              "yes_votes": 12286,
+              "no_votes": 19675,
+              "invalid_ballots": 204
+            },
+            "Tallinn: Ida-Tallinn (sh Maardu)": {
+              "turnout_denominator": 42242,
+              "yes_votes": 10700,
+              "no_votes": 16540,
+              "invalid_ballots": 178
+            },
+            "Harjumaa": {
+              "turnout_denominator": 45502,
+              "yes_votes": 14954,
+              "no_votes": 17298,
+              "invalid_ballots": 229
+            },
+            "Raplamaa": {
+              "turnout_denominator": 22768,
+              "yes_votes": 7006,
+              "no_votes": 8709,
+              "invalid_ballots": 113
+            },
+            "Hiiumaa": {
+              "turnout_denominator": 7668,
+              "yes_votes": 2382,
+              "no_votes": 3067,
+              "invalid_ballots": 60
+            },
+            "Läänemaa": {
+              "turnout_denominator": 17259,
+              "yes_votes": 5045,
+              "no_votes": 6444,
+              "invalid_ballots": 157
+            },
+            "Saaremaa": {
+              "turnout_denominator": 25334,
+              "yes_votes": 7703,
+              "no_votes": 9175,
+              "invalid_ballots": 194
+            },
+            "Kohtla-Järve linn": {
+              "turnout_denominator": 13800,
+              "yes_votes": 4445,
+              "no_votes": 3615,
+              "invalid_ballots": 78
+            },
+            "Narva linn": {
+              "turnout_denominator": 6096,
+              "yes_votes": 3467,
+              "no_votes": 614,
+              "invalid_ballots": 65
+            },
+            "Sillamäe linn": {
+              "turnout_denominator": 446,
+              "yes_votes": 316,
+              "no_votes": 61,
+              "invalid_ballots": 4
+            },
+            "Ida-Virumaa": {
+              "turnout_denominator": 15562,
+              "yes_votes": 6087,
+              "no_votes": 5520,
+              "invalid_ballots": 79
+            },
+            "Järvamaa": {
+              "turnout_denominator": 27374,
+              "yes_votes": 9984,
+              "no_votes": 9012,
+              "invalid_ballots": 137
+            },
+            "Lääne-Virumaa": {
+              "turnout_denominator": 40978,
+              "yes_votes": 12047,
+              "no_votes": 14166,
+              "invalid_ballots": 269
+            },
+            "Jõgevamaa": {
+              "turnout_denominator": 25945,
+              "yes_votes": 8046,
+              "no_votes": 7282,
+              "invalid_ballots": 141
+            },
+            "Viljandimaa": {
+              "turnout_denominator": 42892,
+              "yes_votes": 18766,
+              "no_votes": 11142,
+              "invalid_ballots": 175
+            },
+            "Tartu linn": {
+              "turnout_denominator": 54259,
+              "yes_votes": 11903,
+              "no_votes": 19141,
+              "invalid_ballots": 339
+            },
+            "Tartumaa": {
+              "turnout_denominator": 27616,
+              "yes_votes": 8903,
+              "no_votes": 8962,
+              "invalid_ballots": 99
+            },
+            "Põlvamaa": {
+              "turnout_denominator": 21218,
+              "yes_votes": 5978,
+              "no_votes": 5980,
+              "invalid_ballots": 73
+            },
+            "Valgamaa": {
+              "turnout_denominator": 22705,
+              "yes_votes": 8227,
+              "no_votes": 6950,
+              "invalid_ballots": 135
+            },
+            "Võrumaa": {
+              "turnout_denominator": 26295,
+              "yes_votes": 7555,
+              "no_votes": 9148,
+              "invalid_ballots": 158
+            },
+            "Pärnu linn": {
+              "turnout_denominator": 29678,
+              "yes_votes": 8295,
+              "no_votes": 11217,
+              "invalid_ballots": 227
+            },
+            "Pärnumaa": {
+              "turnout_denominator": 27613,
+              "yes_votes": 10368,
+              "no_votes": 7526,
+              "invalid_ballots": 118
+            },
+            "Lisajaoskonnad": {
+              "turnout_denominator": 8314,
+              "yes_votes": 1673,
+              "no_votes": 6514,
+              "invalid_ballots": 39
+            }
+          },
+          "overseas_unit": "Lisajaoskonnad"
+        }
+      },
+      "flags": [
+        {
+          "field": "questions",
+          "checked_on": "2026-12-21",
+          "source": "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=22",
+          "comment": "The national table reports 66.8% turnout for both questions. For additional, 446478 / 669080 rounds to 66.7%. The participation table on PDF page 23 uses main-question voters; the basis of the separate published additional percentage is unclear."
+        }
+      ]
+    },
+    "ee:referendum:2003-09-14": {
+      "referendum_date": "2003-09-14",
+      "sources": [
+        "https://www.valimised.ee/et/valimiste-arhiiv/rahvahaaletused/rahvahaaletus-euroopa-liiduga-uhinemise-ning-eesti-vabariigi",
+        "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=21",
+        "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=22",
+        "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=25",
+        "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=26"
+      ],
+      "questions": {
+        "main": {
+          "text": "Kas Teie olete Euroopa Liiduga ühinemise ja Eesti Vabariigi põhiseaduse täiendamise seaduse vastuvõtmise poolt?",
+          "turnout_denominator": 867714,
+          "voters": 555835,
+          "turnout_percent": 64.1,
+          "valid_ballots": 553111,
+          "invalid_ballots": 2724,
+          "yes_votes": 369657,
+          "no_votes": 183454,
+          "outcome": "approved",
+          "reporting_units": {
+            "Harju maakond": {
+              "turnout_denominator": 79598,
+              "yes_votes": 37670,
+              "no_votes": 16251,
+              "invalid_ballots": 202
+            },
+            "Hiiu maakond": {
+              "turnout_denominator": 8524,
+              "yes_votes": 3793,
+              "no_votes": 1794,
+              "invalid_ballots": 26
+            },
+            "Ida-Viru maakond": {
+              "turnout_denominator": 65049,
+              "yes_votes": 20634,
+              "no_votes": 15565,
+              "invalid_ballots": 171
+            },
+            "Jõgeva maakond": {
+              "turnout_denominator": 28879,
+              "yes_votes": 11309,
+              "no_votes": 5907,
+              "invalid_ballots": 100
+            },
+            "Järva maakond": {
+              "turnout_denominator": 29980,
+              "yes_votes": 12886,
+              "no_votes": 5950,
+              "invalid_ballots": 65
+            },
+            "Lääne maakond": {
+              "turnout_denominator": 21022,
+              "yes_votes": 8759,
+              "no_votes": 4477,
+              "invalid_ballots": 51
+            },
+            "Lääne-Viru maakond": {
+              "turnout_denominator": 48350,
+              "yes_votes": 19315,
+              "no_votes": 9930,
+              "invalid_ballots": 161
+            },
+            "Põlva maakond": {
+              "turnout_denominator": 25471,
+              "yes_votes": 9043,
+              "no_votes": 5565,
+              "invalid_ballots": 93
+            },
+            "Pärnu maakond": {
+              "turnout_denominator": 67328,
+              "yes_votes": 28573,
+              "no_votes": 14237,
+              "invalid_ballots": 172
+            },
+            "Rapla maakond": {
+              "turnout_denominator": 28256,
+              "yes_votes": 11597,
+              "no_votes": 6397,
+              "invalid_ballots": 72
+            },
+            "Saare maakond": {
+              "turnout_denominator": 28869,
+              "yes_votes": 11084,
+              "no_votes": 6676,
+              "invalid_ballots": 65
+            },
+            "Tartu maakond": {
+              "turnout_denominator": 36319,
+              "yes_votes": 14967,
+              "no_votes": 6957,
+              "invalid_ballots": 109
+            },
+            "Valga maakond": {
+              "turnout_denominator": 25008,
+              "yes_votes": 9314,
+              "no_votes": 5638,
+              "invalid_ballots": 76
+            },
+            "Viljandi maakond": {
+              "turnout_denominator": 44264,
+              "yes_votes": 18494,
+              "no_votes": 8640,
+              "invalid_ballots": 134
+            },
+            "Võru maakond": {
+              "turnout_denominator": 30813,
+              "yes_votes": 10955,
+              "no_votes": 7844,
+              "invalid_ballots": 89
+            },
+            "Tallinna linn": {
+              "turnout_denominator": 227361,
+              "yes_votes": 107405,
+              "no_votes": 48820,
+              "invalid_ballots": 554
+            },
+            "Tartu linn": {
+              "turnout_denominator": 72623,
+              "yes_votes": 33859,
+              "no_votes": 12806,
+              "invalid_ballots": 584
+            }
+          },
+          "overseas_subset": {
+            "included_in": "Tallinna linn",
+            "turnout_denominator": 2768,
+            "yes_votes": 2583,
+            "no_votes": 174,
+            "invalid_ballots": 11
+          }
+        }
+      }
+    }
+  }
+}
