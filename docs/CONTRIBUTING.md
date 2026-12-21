@@ -1,0 +1,18 @@
+# Sources and corrections
+
+Use the [election calendar](https://www.valimised.ee/en/previous-elections) for polling dates. Each record links to the official archive and the relevant PDF pages of [Valimised Eestis 1992–2015](https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf). Page numbers below count PDF pages, not printed folios.
+
+## Estonia
+
+- **28 June 1992:** the [archive](https://www.valimised.ee/et/valimiste-arhiiv/rahvahaaletused/rahvahaaletus-eesti-vabariigi-pohiseaduse-eelnou-pohiseaduse) supplies both questions, national participation and reporting labels. The commission decisions on PDF p. 20 confirm the counts and outcomes. Compare the national table on p. 22 and the 25 rows on pp. 23–24. Match the two web tables by label and exclude `KOKKU`. Use counts, not regional percentages: the printed and web tables use different bases.
+- On p. 23 the single participation column uses main-question respondents. For either question use its own yes, no and invalid counts to recover unit participation. Additional ballots can exceed main ballots in a unit despite being 230 fewer nationally. Both published national rates are 66.8%; the `questions` flag explains why recalculating the additional rate gives 66.7%.
+- `Lisajaoskonnad` means voting abroad here (pp. 23–24, footnotes). It is one of the 25 reporting units for each question.
+- **14 September 2003:** the [archive](https://www.valimised.ee/et/valimiste-arhiiv/rahvahaaletused/rahvahaaletus-euroopa-liiduga-uhinemise-ning-eesti-vabariigi) supplies national participation and 17 reporting units. Use the single combined ballot question on p. 21 and the commission decision on p. 22. In pp. 25–26, `sh välisriigid` is a subset of Tallinn, not an 18th unit. Its 2,768 ballots include 2,583 yes, 174 no and 11 invalid. Do not infer residence from the reporting unit.
+
+## Proposing a change
+
+Identify the country, polling day, question key and affected field in an issue, commit or pull request. Include an official HTTPS source and table or page. Keep existing keys stable. Put evidence in the record's `sources` and the snapshot's `sources`. Advance `retrieved_on` when updating the snapshot, not for an unchanged check.
+
+If evidence conflicts, add a record-level `flags` entry with `checked_on` (ISO date), `source` and a short English `comment` identifying the uncertainty. Name the `field` if applicable; include the question key in the comment for `questions`. Remove only resolved flags and omit an empty array. Never add individual voter data.
+
+Run `python3 -B -m unittest discover -s tools` from this repository. From the parent of sibling checkouts run `python3 -I .github/tools/validate.py referendums` with `jsonschema` 4.18+ installed. For each new country check the official decisions, counting rules, units, totals and source reuse conditions independently.
