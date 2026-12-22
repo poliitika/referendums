@@ -29,7 +29,7 @@ print(data['referendums']['ee:referendum:2003-09-14']['questions']['main']['yes_
 
 ## Pin a release at build time
 
-**Not published yet.** The planned first release is `v0.1.0`. The digest below is for this local draft. Before using the Linux build example, review the actual release, matching `referendums.schema.json` and `SHA256SUMS`, then pin the version and verified digest in the application.
+**No tagged release yet.** The planned first release is `v0.1.0`. The digest below is for the current snapshot. Before using the Linux build example, review the actual release, matching `referendums.schema.json` and `SHA256SUMS`, then pin the version and verified digest in the application.
 
 ```sh
 set -eu
