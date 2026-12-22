@@ -13,10 +13,124 @@
     "https://www.valimised.ee/et/valimiste-arhiiv/rahvahaaletused/rahvahaaletus-euroopa-liiduga-uhinemise-ning-eesti-vabariigi",
     "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=21",
     "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=25",
-    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=26"
+    "https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf#page=26",
+    "https://dea.digar.ee/?a=d&d=AKriigiteataja19230309.2.8",
+    "https://dea.digar.ee/?a=d&d=AKriigiteataja19230309.2.9",
+    "https://www.digar.ee/viewer/et/nlib-digar:378891/327056/page/10",
+    "https://dea.digar.ee/?a=d&d=AKriigiteataja19320408.2.16",
+    "https://dea.digar.ee/?a=d&d=jarvateatajaew19320901.2.45",
+    "https://dea.digar.ee/?a=d&d=toehaal19320903.1.1",
+    "https://dea.digar.ee/?a=d&d=paevalehtew19320901.2.22",
+    "https://dea.digar.ee/?a=d&d=AKriigiteataja19331028.2.3",
+    "https://dea.digar.ee/?a=d&d=AKriigiteataja19360312.2.3",
+    "https://dea.digar.ee/?a=d&d=postimeesew19360307.2.15"
   ],
-  "retrieved_on": "2026-12-21",
+  "retrieved_on": "2026-12-22",
   "referendums": {
+    "ee:referendum:1923-02-17": {
+      "referendum_date": "1923-02-17",
+      "referendum_end_date": "1923-02-19",
+      "sources": [
+        "https://dea.digar.ee/?a=d&d=AKriigiteataja19230309.2.8",
+        "https://dea.digar.ee/?a=d&d=AKriigiteataja19230309.2.9",
+        "https://www.digar.ee/viewer/et/nlib-digar:378891/327056/page/10"
+      ],
+      "questions": {
+        "main": {
+          "text": "Asutawa Kogu poolt 2. mail 1920 a. wastuwõetud algkooli seaduse muutmise seadus.",
+          "text_basis": "proposal_title",
+          "turnout_denominator": 700357,
+          "voters": 461005,
+          "valid_ballots": 458845,
+          "invalid_ballots": 2160,
+          "yes_votes": 328369,
+          "no_votes": 130476,
+          "outcome": "approved"
+        }
+      }
+    },
+    "ee:referendum:1932-08-13": {
+      "referendum_date": "1932-08-13",
+      "referendum_end_date": "1932-08-15",
+      "sources": [
+        "https://dea.digar.ee/?a=d&d=AKriigiteataja19320408.2.16",
+        "https://dea.digar.ee/?a=d&d=jarvateatajaew19320901.2.45",
+        "https://dea.digar.ee/?a=d&d=toehaal19320903.1.1",
+        "https://dea.digar.ee/?a=d&d=paevalehtew19320901.2.22"
+      ],
+      "questions": {
+        "main": {
+          "text": "Eesti Vabariigi Põhiseaduse muutmise eelnõu",
+          "text_basis": "proposal_title",
+          "turnout_denominator": 765111,
+          "voters": 692364,
+          "valid_ballots": 679194,
+          "invalid_ballots": 6520,
+          "empty_envelopes": 6650,
+          "yes_votes": 333979,
+          "no_votes": 345215,
+          "outcome": "rejected"
+        }
+      },
+      "flags": [
+        {
+          "field": "questions",
+          "checked_on": "2026-12-22",
+          "source": "https://dea.digar.ee/?a=d&d=paevalehtew19320901.2.22",
+          "comment": "Päevaleht prints 692362 participants and 6250 invalid ballots for main. The board-approved figures reported by Järva Teataja, corroborated by Tõe Hääl, reconcile to 692364 participants, including 6520 invalid ballots and 6650 empty envelopes."
+        }
+      ]
+    },
+    "ee:referendum:1933-10-14": {
+      "referendum_date": "1933-10-14",
+      "referendum_end_date": "1933-10-16",
+      "sources": [
+        "https://dea.digar.ee/?a=d&d=AKriigiteataja19331028.2.3"
+      ],
+      "questions": {
+        "main": {
+          "text": "Eesti Vabariigi Põhiseaduse muutmise seadus",
+          "text_basis": "proposal_title",
+          "turnout_denominator": 739416,
+          "voters": 576317,
+          "valid_ballots": 574848,
+          "invalid_ballots": 1469,
+          "yes_votes": 416878,
+          "no_votes": 156894,
+          "neutral_votes": 1076,
+          "outcome": "approved"
+        }
+      }
+    },
+    "ee:referendum:1936-02-23": {
+      "referendum_date": "1936-02-23",
+      "referendum_end_date": "1936-02-25",
+      "sources": [
+        "https://dea.digar.ee/?a=d&d=AKriigiteataja19360312.2.3",
+        "https://dea.digar.ee/?a=d&d=postimeesew19360307.2.15"
+      ],
+      "questions": {
+        "main": {
+          "text": "Eesti rahva otsus rahvuskogu kokkukutsumiseks.",
+          "text_basis": "proposal_title",
+          "turnout_denominator": 759388,
+          "voters": 629217,
+          "valid_ballots": 623042,
+          "invalid_ballots": 6175,
+          "yes_votes": 474218,
+          "no_votes": 148824,
+          "outcome": "approved"
+        }
+      },
+      "flags": [
+        {
+          "field": "questions",
+          "checked_on": "2026-12-22",
+          "source": "https://dea.digar.ee/?a=d&d=postimeesew19360307.2.15",
+          "comment": "For main, Postimees prints 82.80% turnout. The published counts of 629217 voters and 759388 eligible voters give about 82.86%. The percentage field is omitted."
+        }
+      ]
+    },
     "ee:referendum:1991-03-03": {
       "referendum_date": "1991-03-03",
       "sources": [

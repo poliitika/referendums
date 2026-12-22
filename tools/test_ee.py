@@ -25,16 +25,36 @@ class ReferendumTest(unittest.TestCase):
                               q['invalid_ballots'], q['outcome']), (base, voters, yes, no, invalid, outcome))
             self.assertTrue(q['text'].endswith('?'))
 
+    def test_prewar_results(self):
+        cases = [
+            ('1923-02-17', '1923-02-19', 700357, 461005, 328369, 130476, 2160, None, None, 'approved'),
+            ('1932-08-13', '1932-08-15', 765111, 692364, 333979, 345215, 6520, None, 6650, 'rejected'),
+            ('1933-10-14', '1933-10-16', 739416, 576317, 416878, 156894, 1469, 1076, None, 'approved'),
+            ('1936-02-23', '1936-02-25', 759388, 629217, 474218, 148824, 6175, None, None, 'approved'),
+        ]
+        fields = ('turnout_denominator', 'voters', 'yes_votes', 'no_votes', 'invalid_ballots',
+                  'neutral_votes', 'empty_envelopes', 'outcome')
+        for start, end, *expected in cases:
+            with self.subTest(start=start):
+                day = DAYS['ee:referendum:' + start]
+                q = day['questions']['main']
+                self.assertEqual(day['referendum_end_date'], end)
+                self.assertEqual(q['text_basis'], 'proposal_title')
+                self.assertEqual([q.get(field) for field in fields], expected)
+
     def test_sources_and_totals(self):
         for key, day in DAYS.items():
             self.assertEqual(key, 'ee:referendum:' + day['referendum_date'])
             self.assertLessEqual(day['referendum_date'], DATA['retrieved_on'])
+            if 'referendum_end_date' in day:
+                self.assertLess(day['referendum_date'], day['referendum_end_date'])
+                self.assertLessEqual(day['referendum_end_date'], DATA['retrieved_on'])
             self.assertTrue(set(day['sources']).issubset(DATA['sources']))
             for flag in day.get('flags', []):
                 self.assertIn(flag['source'], day['sources'])
             for q in day['questions'].values():
-                self.assertEqual(q['yes_votes'] + q['no_votes'], q['valid_ballots'])
-                self.assertEqual(q['valid_ballots'] + q['invalid_ballots'], q['voters'])
+                self.assertEqual(q['yes_votes'] + q['no_votes'] + q.get('neutral_votes', 0), q['valid_ballots'])
+                self.assertEqual(q['valid_ballots'] + q['invalid_ballots'] + q.get('empty_envelopes', 0), q['voters'])
                 self.assertLessEqual(q['voters'], q['turnout_denominator'])
 
     def test_1991_protocol(self):

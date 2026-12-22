@@ -18,7 +18,8 @@
         "required": ["referendum_date", "sources", "questions"],
         "dependentRequired": {"reporting_voting_districts": ["voting_districts"]},
         "properties": {
-          "referendum_date": {"type": "string", "format": "date"},
+          "referendum_date": {"type": "string", "format": "date", "description": "First regular polling day."},
+          "referendum_end_date": {"type": "string", "format": "date", "description": "Last regular polling day for a multi-day poll."},
           "voting_districts": {"type": "integer", "minimum": 1},
           "reporting_voting_districts": {"$ref": "#/$defs/count"},
           "sources": {"$ref": "#/$defs/sources"},
@@ -35,7 +36,7 @@
               "additionalProperties": false,
               "required": ["checked_on", "comment", "source"],
               "properties": {
-                "field": {"enum": ["referendum_date", "sources", "questions", "voting_districts", "reporting_voting_districts"]},
+                "field": {"enum": ["referendum_date", "referendum_end_date", "sources", "questions", "voting_districts", "reporting_voting_districts"]},
                 "checked_on": {"type": "string", "format": "date"},
                 "comment": {"type": "string", "pattern": "\\S"},
                 "source": {"$ref": "#/$defs/source"}
@@ -57,7 +58,9 @@
         "turnout_denominator": {"$ref": "#/$defs/count"},
         "yes_votes": {"$ref": "#/$defs/count"},
         "no_votes": {"$ref": "#/$defs/count"},
-        "invalid_ballots": {"$ref": "#/$defs/count"}
+        "neutral_votes": {"$ref": "#/$defs/count", "description": "Separately counted neutral responses when the source reports them."},
+        "invalid_ballots": {"$ref": "#/$defs/count"},
+        "empty_envelopes": {"$ref": "#/$defs/count", "description": "Envelopes without a ballot when reported separately from invalid ballots."}
       }
     },
     "question": {
@@ -66,6 +69,7 @@
       "required": ["text", "voters", "valid_ballots", "outcome"],
       "properties": {
         "text": {"type": "string", "pattern": "\\S"},
+        "text_basis": {"const": "proposal_title", "description": "The original-language title of the proposal. Omitted when text is the ballot question."},
         "turnout_denominator": {"minimum": 1},
         "ballot_recipients": {"$ref": "#/$defs/count"},
         "voters": {"$ref": "#/$defs/count"},
