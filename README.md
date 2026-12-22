@@ -1,6 +1,6 @@
 # Referendums
 
-National yes/no referendums, one UTF-8 JSON snapshot per country. [Estonia](data/ee.json) covers the February 1923, August 1932, October 1933 and February 1936 referendums, the 1991 independence referendum, the 1992 constitutional vote and the 2003 vote on EU accession and a constitutional amendment. Historical coverage is partial.
+National yes/no referendums, one UTF-8 JSON snapshot per country. [Estonia](data/ee.json) covers the February 1923, August 1932, June and October 1933, and February 1936 referendums, the 1991 independence referendum, the 1992 constitutional vote and the 2003 vote on EU accession and a constitutional amendment. Historical coverage is partial.
 
 Use the [schema](referendums.schema.json) and the pair `(referendum ID, question key)` to find a result. The ID and `referendum_date` use the first regular polling day. Multi-day polls also record the last day in `referendum_end_date`. The two questions in `ee:referendum:1992-06-28` have their own participation counts. Never sum their `voters` to count people.
 

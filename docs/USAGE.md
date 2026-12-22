@@ -34,7 +34,7 @@ print(data['referendums']['ee:referendum:2003-09-14']['questions']['main']['yes_
 ```sh
 set -eu
 version=v0.1.0
-sha256=e739afcaddac7393e8a88d6c2648c3be213532edf278403d1983699eff4c41f4
+sha256=065d88a67c2143119f0108a32a95d57d4a07905c88b71b505905f1f0fabfb8d7
 url="https://github.com/poliitika/referendums/releases/download/$version/ee.json"
 mkdir -p data
 tmp=$(mktemp data/ee.json.XXXXXX)

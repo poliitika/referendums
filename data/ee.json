@@ -21,6 +21,16 @@
     "https://dea.digar.ee/?a=d&d=jarvateatajaew19320901.2.45",
     "https://dea.digar.ee/?a=d&d=toehaal19320903.1.1",
     "https://dea.digar.ee/?a=d&d=paevalehtew19320901.2.22",
+    "https://dea.digar.ee/?a=is&oid=postimeesew19330304&type=staticpdf#page=7",
+    "https://dea.digar.ee/?a=d&d=AKriigiteataja19330407.2.5",
+    "https://dea.digar.ee/?a=d&d=AKriigiteataja19330225.2.4",
+    "https://dea.digar.ee/?a=d&d=sakalaew19330701.2.2",
+    "https://dea.digar.ee/?a=is&oid=revalschezeitung19330630&type=staticpdf#page=7",
+    "https://dea.digar.ee/?a=d&d=jarvateatajaew19330701.2.13",
+    "https://dea.digar.ee/?a=d&d=wabamaa19330701.1.2",
+    "https://dea.digar.ee/?a=d&d=paevalehtew19330610.2.2",
+    "https://dea.digar.ee/?a=d&d=paevalehtew19360221.2.7",
+    "https://dea.digar.ee/?a=d&d=postimeesew19360223.2.7",
     "https://dea.digar.ee/?a=d&d=AKriigiteataja19331028.2.3",
     "https://dea.digar.ee/?a=d&d=AKriigiteataja19360312.2.3",
     "https://dea.digar.ee/?a=d&d=postimeesew19360307.2.15"
@@ -78,6 +88,50 @@
           "checked_on": "2026-12-22",
           "source": "https://dea.digar.ee/?a=d&d=paevalehtew19320901.2.22",
           "comment": "Päevaleht prints 692362 participants and 6250 invalid ballots for main. The board-approved figures reported by Järva Teataja, corroborated by Tõe Hääl, reconcile to 692364 participants, including 6520 invalid ballots and 6650 empty envelopes."
+        }
+      ]
+    },
+    "ee:referendum:1933-06-10": {
+      "referendum_date": "1933-06-10",
+      "referendum_end_date": "1933-06-12",
+      "sources": [
+        "https://dea.digar.ee/?a=is&oid=postimeesew19330304&type=staticpdf#page=7",
+        "https://dea.digar.ee/?a=d&d=AKriigiteataja19330407.2.5",
+        "https://dea.digar.ee/?a=d&d=AKriigiteataja19330225.2.4",
+        "https://dea.digar.ee/?a=d&d=sakalaew19330701.2.2",
+        "https://dea.digar.ee/?a=is&oid=revalschezeitung19330630&type=staticpdf#page=7",
+        "https://dea.digar.ee/?a=d&d=jarvateatajaew19330701.2.13",
+        "https://dea.digar.ee/?a=d&d=wabamaa19330701.1.2",
+        "https://dea.digar.ee/?a=d&d=paevalehtew19330610.2.2",
+        "https://dea.digar.ee/?a=d&d=paevalehtew19360221.2.7",
+        "https://dea.digar.ee/?a=d&d=postimeesew19360223.2.7"
+      ],
+      "questions": {
+        "main": {
+          "text": "Eesti Vabariigi Põhiseaduse muutmise seadus.",
+          "text_basis": "proposal_title",
+          "turnout_denominator": 749453,
+          "voters": 498139,
+          "valid_ballots": 494716,
+          "invalid_ballots": 1714,
+          "empty_envelopes": 1709,
+          "yes_votes": 161598,
+          "no_votes": 333118,
+          "outcome": "rejected"
+        }
+      },
+      "flags": [
+        {
+          "field": "questions",
+          "checked_on": "2026-12-22",
+          "source": "https://dea.digar.ee/?a=d&d=wabamaa19330701.1.2",
+          "comment": "Waba Maa prints 1711 invalid ballots for main, three short of its reported turnout when the empty envelopes are included. Sakala and Revalsche Zeitung both give 1714 invalid ballots, which reconcile to 498139 participants. Waba Maa identifies the 1709 empty envelopes that the other papers describe as neutral."
+        },
+        {
+          "field": "questions",
+          "checked_on": "2026-12-22",
+          "source": "https://dea.digar.ee/?a=d&d=paevalehtew19360221.2.7",
+          "comment": "The 1936 recaps give 161595 yes and 333107 no for main. Päewaleht also gives 749461 eligible voters and 498140 participants. The contemporaneous reports of the Riigikogu board's final count give 161598 yes, 333118 no, 749453 eligible voters and 498139 participants."
         }
       ]
     },
