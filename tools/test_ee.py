@@ -5,6 +5,7 @@ import unittest
 
 DATA = json.loads((Path(__file__).resolve().parents[1] / 'data/ee.json').read_text(encoding='utf-8'))
 DAYS = DATA['referendums']
+NATIONAL_ASSEMBLY = DAYS['ee:referendum:1936-02-23']
 RESTORATION = DAYS['ee:referendum:1991-03-03']
 CONSTITUTION = DAYS['ee:referendum:1992-06-28']
 ACCESSION = DAYS['ee:referendum:2003-09-14']
@@ -78,12 +79,17 @@ class ReferendumTest(unittest.TestCase):
                             for f in CONSTITUTION['flags']))
 
     def test_1936_turnout(self):
-        q = DAYS['ee:referendum:1936-02-23']['questions']['main']
+        q = NATIONAL_ASSEMBLY['questions']['main']
         self.assertEqual(q['turnout_percent'], 82.86)
         self.assertEqual(round(100 * q['voters'] / q['turnout_denominator'], 2), q['turnout_percent'])
 
+    def test_1936_vorumaa(self):
+        unit = NATIONAL_ASSEMBLY['questions']['main']['reporting_units']['Võrumaa']
+        self.assertEqual(tuple(unit[field] for field in COUNTS), (53837, 31850, 11392, 130))
+        self.assertEqual(sum(unit[field] for field in COUNTS[1:]), 43372)
+
     def test_reporting_units(self):
-        for day, size in [(CONSTITUTION, 25), (ACCESSION, 17)]:
+        for day, size in [(NATIONAL_ASSEMBLY, 14), (CONSTITUTION, 25), (ACCESSION, 17)]:
             for q in day['questions'].values():
                 units = q['reporting_units']
                 self.assertEqual(len(units), size)

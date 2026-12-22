@@ -35,7 +35,9 @@
     "https://dea.digar.ee/?a=d&d=AKriigiteataja19360312.2.3",
     "https://dea.digar.ee/?a=d&d=postimeesew19360307.2.15",
     "https://dea.digar.ee/?a=is&oid=paevalehtew19360307&type=staticpdf#page=5",
-    "https://dea.digar.ee/?a=is&oid=deutschezeitung19360309&type=staticpdf#page=1"
+    "https://dea.digar.ee/?a=is&oid=deutschezeitung19360309&type=staticpdf#page=1",
+    "https://dea.digar.ee/?a=is&oid=uuseesti19360307.2.26&type=logicalsectionpdf#page=2",
+    "https://dea.digar.ee/?a=is&oid=parnumaateataja19360310&type=staticpdf#page=5"
   ],
   "retrieved_on": "2026-12-22",
   "referendums": {
@@ -165,7 +167,9 @@
         "https://dea.digar.ee/?a=d&d=AKriigiteataja19360312.2.3",
         "https://dea.digar.ee/?a=d&d=postimeesew19360307.2.15",
         "https://dea.digar.ee/?a=is&oid=paevalehtew19360307&type=staticpdf#page=5",
-        "https://dea.digar.ee/?a=is&oid=deutschezeitung19360309&type=staticpdf#page=1"
+        "https://dea.digar.ee/?a=is&oid=deutschezeitung19360309&type=staticpdf#page=1",
+        "https://dea.digar.ee/?a=is&oid=uuseesti19360307.2.26&type=logicalsectionpdf#page=2",
+        "https://dea.digar.ee/?a=is&oid=parnumaateataja19360310&type=staticpdf#page=5"
       ],
       "questions": {
         "main": {
@@ -178,7 +182,93 @@
           "invalid_ballots": 6175,
           "yes_votes": 474218,
           "no_votes": 148824,
-          "outcome": "approved"
+          "outcome": "approved",
+          "reporting_units": {
+            "Harjumaa": {
+              "turnout_denominator": 71504,
+              "yes_votes": 50307,
+              "no_votes": 9419,
+              "invalid_ballots": 293
+            },
+            "Järvamaa": {
+              "turnout_denominator": 38980,
+              "yes_votes": 27431,
+              "no_votes": 5097,
+              "invalid_ballots": 224
+            },
+            "Läänemaa": {
+              "turnout_denominator": 49501,
+              "yes_votes": 36043,
+              "no_votes": 4349,
+              "invalid_ballots": 156
+            },
+            "Narva": {
+              "turnout_denominator": 17825,
+              "yes_votes": 12001,
+              "no_votes": 4082,
+              "invalid_ballots": 177
+            },
+            "Petserimaa": {
+              "turnout_denominator": 39008,
+              "yes_votes": 25427,
+              "no_votes": 7421,
+              "invalid_ballots": 393
+            },
+            "Pärnumaa": {
+              "turnout_denominator": 65731,
+              "yes_votes": 42527,
+              "no_votes": 11301,
+              "invalid_ballots": 287
+            },
+            "Saaremaa": {
+              "turnout_denominator": 34837,
+              "yes_votes": 25799,
+              "no_votes": 4103,
+              "invalid_ballots": 314
+            },
+            "Tallinn": {
+              "turnout_denominator": 109375,
+              "yes_votes": 48373,
+              "no_votes": 35997,
+              "invalid_ballots": 1960
+            },
+            "Tartu": {
+              "turnout_denominator": 45015,
+              "yes_votes": 16699,
+              "no_votes": 18988,
+              "invalid_ballots": 827
+            },
+            "Tartumaa": {
+              "turnout_denominator": 79507,
+              "yes_votes": 49077,
+              "no_votes": 14987,
+              "invalid_ballots": 617
+            },
+            "Valgamaa": {
+              "turnout_denominator": 25179,
+              "yes_votes": 16771,
+              "no_votes": 4938,
+              "invalid_ballots": 250
+            },
+            "Viljandimaa": {
+              "turnout_denominator": 51994,
+              "yes_votes": 35743,
+              "no_votes": 7610,
+              "invalid_ballots": 183
+            },
+            "Virumaa": {
+              "turnout_denominator": 77045,
+              "yes_votes": 56170,
+              "no_votes": 9140,
+              "invalid_ballots": 364
+            },
+            "Võrumaa": {
+              "turnout_denominator": 53837,
+              "yes_votes": 31850,
+              "no_votes": 11392,
+              "invalid_ballots": 130
+            }
+          }
         }
       },
       "flags": [
@@ -187,6 +277,12 @@
           "checked_on": "2026-12-22",
           "source": "https://dea.digar.ee/?a=d&d=postimeesew19360307.2.15",
           "comment": "For main, Postimees prints 759388 eligible voters and 82.80% turnout. Its 629217 participants give 82.86% when rounded to two decimals. Päewaleht and Deutsche Zeitung report 759338 eligible voters and 82.86% turnout."
+        },
+        {
+          "field": "questions",
+          "checked_on": "2026-12-22",
+          "source": "https://dea.digar.ee/?a=is&oid=paevalehtew19360307&type=staticpdf#page=5",
+          "comment": "For main reporting_units, Päewaleht prints 53857 eligible voters for Võrumaa, giving a district sum of 759358. Uus Eesti and Pärnumaa Teataja both print 53837, giving the published national electorate of 759338."
         }
       ]
     },
