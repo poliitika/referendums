@@ -31,7 +31,7 @@ class ReferendumTest(unittest.TestCase):
             ('1932-08-13', '1932-08-15', 765111, 692364, 333979, 345215, 6520, None, 6650, 'rejected'),
             ('1933-06-10', '1933-06-12', 749453, 498139, 161598, 333118, 1714, None, 1709, 'rejected'),
             ('1933-10-14', '1933-10-16', 739416, 576317, 416878, 156894, 1469, 1076, None, 'approved'),
-            ('1936-02-23', '1936-02-25', 759388, 629217, 474218, 148824, 6175, None, None, 'approved'),
+            ('1936-02-23', '1936-02-25', 759338, 629217, 474218, 148824, 6175, None, None, 'approved'),
         ]
         fields = ('turnout_denominator', 'voters', 'yes_votes', 'no_votes', 'invalid_ballots',
                   'neutral_votes', 'empty_envelopes', 'outcome')
@@ -76,6 +76,11 @@ class ReferendumTest(unittest.TestCase):
             self.assertEqual(round(100 * q['voters'] / q['turnout_denominator'], 1), calculated)
         self.assertTrue(any(f.get('field') == 'questions' and 'additional' in f['comment']
                             for f in CONSTITUTION['flags']))
+
+    def test_1936_turnout(self):
+        q = DAYS['ee:referendum:1936-02-23']['questions']['main']
+        self.assertEqual(q['turnout_percent'], 82.86)
+        self.assertEqual(round(100 * q['voters'] / q['turnout_denominator'], 2), q['turnout_percent'])
 
     def test_reporting_units(self):
         for day, size in [(CONSTITUTION, 25), (ACCESSION, 17)]:

@@ -33,7 +33,9 @@
     "https://dea.digar.ee/?a=d&d=postimeesew19360223.2.7",
     "https://dea.digar.ee/?a=d&d=AKriigiteataja19331028.2.3",
     "https://dea.digar.ee/?a=d&d=AKriigiteataja19360312.2.3",
-    "https://dea.digar.ee/?a=d&d=postimeesew19360307.2.15"
+    "https://dea.digar.ee/?a=d&d=postimeesew19360307.2.15",
+    "https://dea.digar.ee/?a=is&oid=paevalehtew19360307&type=staticpdf#page=5",
+    "https://dea.digar.ee/?a=is&oid=deutschezeitung19360309&type=staticpdf#page=1"
   ],
   "retrieved_on": "2026-12-22",
   "referendums": {
@@ -161,14 +163,17 @@
       "referendum_end_date": "1936-02-25",
       "sources": [
         "https://dea.digar.ee/?a=d&d=AKriigiteataja19360312.2.3",
-        "https://dea.digar.ee/?a=d&d=postimeesew19360307.2.15"
+        "https://dea.digar.ee/?a=d&d=postimeesew19360307.2.15",
+        "https://dea.digar.ee/?a=is&oid=paevalehtew19360307&type=staticpdf#page=5",
+        "https://dea.digar.ee/?a=is&oid=deutschezeitung19360309&type=staticpdf#page=1"
       ],
       "questions": {
         "main": {
           "text": "Eesti rahva otsus rahvuskogu kokkukutsumiseks.",
           "text_basis": "proposal_title",
-          "turnout_denominator": 759388,
+          "turnout_denominator": 759338,
           "voters": 629217,
+          "turnout_percent": 82.86,
           "valid_ballots": 623042,
           "invalid_ballots": 6175,
           "yes_votes": 474218,
@@ -181,7 +186,7 @@
           "field": "questions",
           "checked_on": "2026-12-22",
           "source": "https://dea.digar.ee/?a=d&d=postimeesew19360307.2.15",
-          "comment": "For main, Postimees prints 82.80% turnout. The published counts of 629217 voters and 759388 eligible voters give about 82.86%. The percentage field is omitted."
+          "comment": "For main, Postimees prints 759388 eligible voters and 82.80% turnout. Its 629217 participants give 82.86% when rounded to two decimals. Päewaleht and Deutsche Zeitung report 759338 eligible voters and 82.86% turnout."
         }
       ]
     },
