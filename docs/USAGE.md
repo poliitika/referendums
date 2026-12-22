@@ -45,4 +45,4 @@ chmod 644 "$tmp"
 mv "$tmp" data/ee.json
 ```
 
-Ship the verified file with the application for offline use. Avoid `main` and `latest`. Follow the [repository-wide version policy](https://github.com/poliitika/.github/blob/main/docs/RELEASES.md). Release notes identify affected countries. Review changes and flags before upgrading both pins; restore both to roll back.
+Check the terms of the pinned version before redistribution. Ship the verified file and its required license and attribution notices with the application for offline use. Avoid `main` and `latest`. Follow the [repository-wide version policy](https://github.com/poliitika/.github/blob/main/docs/RELEASES.md). Release notes identify affected countries. Review changes and flags before upgrading both pins; restore both to roll back.

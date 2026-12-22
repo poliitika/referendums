@@ -18,3 +18,7 @@ Identify the country, polling day, question key and affected field in an issue, 
 If evidence conflicts, add a record-level `flags` entry with `checked_on` (ISO date), `source` and a short English `comment` identifying the uncertainty. Name the `field` if applicable; include the question key in the comment for `questions`. Remove only resolved flags and omit an empty array. Never add individual voter data.
 
 Run `python3 -B -m unittest discover -s tools` from this repository. From the parent of sibling checkouts run `python3 -I .github/tools/validate.py referendums` with `jsonschema` 4.18+ installed. For each new country check the official decisions, counting rules, units, totals and source reuse conditions independently.
+
+## Licensing
+
+By contributing, you agree to license your original work under [MITNC-1.0](../LICENSE). For third-party material, verify redistribution rights, cite the source and preserve its license and required notices.

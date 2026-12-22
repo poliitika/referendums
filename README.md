@@ -9,3 +9,9 @@ Use the [schema](referendums.schema.json) and the pair `(referendum ID, question
 - When available, `reporting_units` partitions the result by source label. These are not permanent geographic IDs. `overseas_unit` identifies a separate row; `overseas_subset` gives counts already inside the named `included_in` row. Neither adds votes to the total.
 
 [Usage and version pins](docs/USAGE.md) · [Sources, checks and corrections](docs/CONTRIBUTING.md)
+
+## License
+
+[![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-blue)](LICENSE)
+
+The [MIT + NO CLAUDE License](LICENSE) covers original contributions to this repository, including the selection and arrangement of data where protected. It does not restrict reuse of public-domain facts or change the terms of third-party material. See `sources` in each country file for the original sources.
